@@ -1,0 +1,117 @@
+.card {
+  display: flex;
+  align-items: stretch;
+  background: #ffffff;
+  border: 1px solid #e4e2db;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.card:hover {
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  transform: translateY(-1px);
+}
+
+.stripe {
+  width: 4px;
+  flex-shrink: 0;
+  background: var(--accent);
+}
+
+.body {
+  flex: 1;
+  padding: 14px 14px 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.name {
+  font-family: 'Syne', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: #1a1a1a;
+  line-height: 1.2;
+}
+
+.roll {
+  font-family: 'Space Mono', monospace;
+  font-size: 10px;
+  color: #b4b2a9;
+  letter-spacing: 0.06em;
+}
+
+.gpa {
+  font-family: 'Space Mono', monospace;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.tag {
+  font-family: 'Space Mono', monospace;
+  font-size: 10px;
+  padding: 2px 8px;
+  border-radius: 20px;
+  background: #f5f4f0;
+  color: #888780;
+  border: 1px solid #e4e2db;
+}
+
+.btn {
+  flex-shrink: 0;
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  writing-mode: initial;
+  padding: 0 14px;
+  border: none;
+  border-left: 1px solid #e4e2db;
+  font-family: 'Space Mono', monospace;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+  min-width: 52px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.btnAdd {
+  background: #f5f4f0;
+  color: #1a1a1a;
+}
+
+.btnAdd:hover {
+  background: #1a1a1a;
+  color: #ffffff;
+}
+
+.btnRemove {
+  background: #fff0f0;
+  color: #d85a30;
+}
+
+.btnRemove:hover {
+  background: #d85a30;
+  color: #ffffff;
+}
